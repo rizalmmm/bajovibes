@@ -51,7 +51,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
 </head>
 <body id="top">
 
@@ -168,6 +168,11 @@
                                   <option value="Fun Dive">Fun Dive</option>
                                   <option value="Open Water Course">Open Water Course</option>
                                   <option value="Advanced Open Water Course">Advanced Open Water Course</option>
+                                  <optgroup label="Dive &amp; Stay Komodo (3D2N)">
+                                    <option value="Dive &amp; Stay Komodo - Regular Package">Dive &amp; Stay Komodo - Regular Package</option>
+                                    <option value="Dive &amp; Stay Komodo - Early Bird Package">Dive &amp; Stay Komodo - Early Bird Package</option>
+                                    <option value="Dive &amp; Stay Komodo - Private Experience Package">Dive &amp; Stay Komodo - Private Experience Package</option>
+                                  </optgroup>
                                 </select>
                               </div>
                               <div class="field">
@@ -238,6 +243,46 @@
                           <button type="button" class="btn btn-teal" data-select-package="Open Water Course" aria-controls="booking-form">Select Courses</button>
                         </article>
                       </div>
+
+                      <!-- Fun Dive Bundling: Dive & Stay Komodo -->
+                      <article class="pkg-card bundle" data-packages="Dive &amp; Stay Komodo - Regular Package|Dive &amp; Stay Komodo - Early Bird Package|Dive &amp; Stay Komodo - Private Experience Package">
+                        <div class="bundle-info">
+                          <p class="bundle-eyebrow">Fun Dive Bundling</p>
+                          <h4>Dive &amp; Stay Komodo</h4>
+                          <p class="bundle-duration">3 Days 2 Nights Experience</p>
+                          <ul class="bundle-list">
+                            <li>2 Days Fun Diving</li>
+                            <li>2 Nights Accommodation</li>
+                            <li>Small Group Experience</li>
+                            <li>Explore Komodo Underwater Paradise</li>
+                          </ul>
+                          <p class="bundle-tagline">Stay Local. Dive Komodo. Feel the Vibes.</p>
+                        </div>
+                        <div class="bundle-pricing">
+                          <ul class="tiers">
+                              <li>
+                                <button type="button" class="tier" data-select-package="Dive &amp; Stay Komodo - Regular Package" aria-controls="booking-form">
+                                  <span class="tier-name">Regular Package</span>
+                                  <span class="tier-price">Rp6.700.000<small>/person</small></span>
+                                </button>
+                              </li>
+                              <li>
+                                <button type="button" class="tier is-featured" data-select-package="Dive &amp; Stay Komodo - Early Bird Package" aria-controls="booking-form">
+                                  <span class="tier-name">Early Bird Package</span>
+                                  <span class="tier-price">Rp6.500.000<small>/person</small></span>
+                                </button>
+                              </li>
+                              <li>
+                                <button type="button" class="tier" data-select-package="Dive &amp; Stay Komodo - Private Experience Package" aria-controls="booking-form">
+                                  <span class="tier-name">Private Experience Package</span>
+                                  <span class="tier-price">Rp7.000.000<small>/person</small></span>
+                                </button>
+                              </li>
+                          </ul>
+                          <p class="bundle-note">Price exclude Komodo National Park Fee.<br>Komodo National Park Fee 300.000 IDR/person.</p>
+                          <button type="button" class="btn btn-gold btn-block" data-select-package="Dive &amp; Stay Komodo - Early Bird Package" aria-controls="booking-form">Book Your Experience Now</button>
+                        </div>
+                      </article>
 
                       <div class="pkg-actions">
                         <a href="#contact" class="btn btn-navy">Contact or Book</a>
@@ -627,8 +672,22 @@
         <div class="stories-grid">
           <figure class="story reveal">
             <span class="story-quote" aria-hidden="true">&ldquo;</span>
-            <blockquote>[GANTI DENGAN TESTIMONIAL TAMU ASLI — CONTOH SAJA]</blockquote>
-            <figcaption>[GANTI DENGAN NAMA TAMU ASLI]</figcaption>
+            <blockquote>
+              <p class="story-lead">An unforgettable private tour in Komodo National Park!</p>
+              <p>No crowds, no stress – just an amazing experience, beautiful places and unforgettable memories.</p>
+              <ul class="story-tags" aria-label="100% Private Tour, 100% Quality, 100% Fun, 100% Safety, 100% Unforgettable">
+                <li>100% Private Tour</li>
+                <li>100% Quality</li>
+                <li>100% Fun</li>
+                <li>100% Safety</li>
+                <li>100% Unforgettable</li>
+              </ul>
+              <p>A huge thank you to our friends at @bajovibestrip for making this experience so special! If you want to explore Komodo your own way, these are the guys to go with!</p>
+            </blockquote>
+            <figcaption>
+              <a href="https://instagram.com/manuelpoppinger" target="_blank" rel="noopener">@manuelpoppinger</a>
+              <span class="story-meta">Private Tour · Komodo National Park · via Instagram</span>
+            </figcaption>
           </figure>
           <figure class="story reveal">
             <span class="story-quote" aria-hidden="true">&ldquo;</span>
