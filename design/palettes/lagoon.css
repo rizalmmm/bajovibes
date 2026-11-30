@@ -1,0 +1,25 @@
+/* Option 1 — Pearl Lagoon: airy, fresh, closest to the logo blue. Accent: sea glass aqua. */
+:root {
+  --navy: #0d3b47;
+  --navy-deep: #082a33;
+  --teal: #12909c;
+  --teal-dark: #0d7782;
+  --logo-blue: #2fb3c4;
+  --gold: #8ee0d4;
+  --gold-dark: #6fd1c3;
+  --sand: #f1f7f6;
+  --mint: #e2f2f0;
+  --ink: #12333d;
+  --muted: #5f7579;
+  --line: rgba(13, 59, 71, 0.1);
+  --deep-rgb: 8, 42, 51;
+  --primary-rgb: 18, 144, 156;
+  --accent-rgb: 142, 224, 212;
+}
+body { background: #fbfdfc; }
+.tour-card, .story, .pkg-panel { background: #fff; }
+.eyebrow-light { color: #b5efe7; }
+h1 em, h2 em { color: var(--teal); }
+.hero h1 em, .values h2 em, .cta h2 em { color: var(--gold); }
+.btn-gold, .cta .btn-navy { color: var(--navy-deep); }
+.story-quote { color: var(--teal); opacity: .5; }

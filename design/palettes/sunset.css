@@ -1,0 +1,36 @@
+/* Option 3 — Komodo Sunset: bold, warm. Petrol ocean blue + terracotta sunset + warm sand. */
+:root {
+  --navy: #143f5a;
+  --navy-deep: #0c2a3f;
+  --teal: #1b7d8a;
+  --teal-dark: #146571;
+  --logo-blue: #2ba3c0;
+  --gold: #e3704f;
+  --gold-dark: #cf5a3a;
+  --sand: #f5ece1;
+  --mint: #f1e3d6;
+  --ink: #1a2f3f;
+  --muted: #6c6862;
+  --line: rgba(20, 63, 90, 0.11);
+  --deep-rgb: 12, 42, 63;
+  --primary-rgb: 27, 125, 138;
+  --accent-rgb: 227, 112, 79;
+}
+body { background: #fbf7f2; }
+h1 em, h2 em { color: var(--gold); }
+.hero h1 em { color: #f6b08f; }
+.eyebrow { color: var(--gold-dark); background: rgba(227, 112, 79, 0.1); }
+.eyebrow-light { color: #ffd2bd; background: rgba(255, 255, 255, 0.1); }
+.btn-gold { color: #fff; }
+.btn-gold:hover { color: #fff; }
+.cta .btn-navy { color: #fff; }
+.tour-card, .story, .pkg-panel, .pkg-card { background: #fffdf9; }
+.tour-from { background: rgba(227, 112, 79, 0.08); }
+.tour-from strong { color: var(--gold-dark); }
+.story-tags li { background: rgba(227, 112, 79, 0.1); color: var(--gold-dark); }
+.value-icon svg { stroke: #f6b08f; }
+.road-watermark { color: var(--gold); opacity: 0.07; }
+.route li::before { border-color: var(--gold); }
+.route li:last-child::before { background: var(--gold); box-shadow: 0 0 0 5px rgba(227, 112, 79, 0.18); }
+.route li:not(:last-child)::after { background: repeating-linear-gradient(90deg, var(--gold) 0 4px, transparent 4px 8px); }
+.site-footer { background: #fbf7f2; }

@@ -1,0 +1,51 @@
+/* Option 2 — Midnight Reef: deep-sea dark, luxurious. Accents: bioluminescent cyan + brass. */
+:root {
+  --navy: #0b1d2e;
+  --navy-deep: #06111c;
+  --teal: #2fb8c9;
+  --teal-dark: #1f9cad;
+  --logo-blue: #57d3df;
+  --gold: #cfae6b;
+  --gold-dark: #bb9752;
+  --sand: #0e2234;
+  --mint: #e5f3f4;
+  --ink: #0f1f2e;
+  --muted: #5d6b77;
+  --line: rgba(11, 29, 46, 0.1);
+  --deep-rgb: 6, 17, 28;
+  --primary-rgb: 47, 184, 201;
+  --accent-rgb: 207, 174, 107;
+}
+body { background: #f6f4ef; }
+h1 em, h2 em { color: #1d8fa0; }
+.hero h1 em { color: var(--gold); }
+.eyebrow-light { color: #8fe3ec; }
+
+/* Tours + stories become dark "night dive" sections */
+.tours, .stories { margin: 0 var(--frame); border-radius: var(--radius-lg); background: var(--navy); }
+.stories { margin-top: var(--frame); margin-bottom: var(--frame); background: var(--navy-deep); }
+.tours h2, .stories h2 { color: #fff; }
+.tours h2 em, .stories h2 em { color: var(--gold); }
+.tours .eyebrow, .stories .eyebrow { color: #8fe3ec; background: rgba(255, 255, 255, 0.07); }
+.tours .section-head-note { color: rgba(255, 255, 255, 0.65); }
+.tour-card { background: #102a40; border-color: rgba(255, 255, 255, 0.08); }
+.tour-body h3, .tour-body h3 a { color: #fff; }
+.tour-body p { color: rgba(255, 255, 255, 0.66); }
+.tour-from { background: rgba(255, 255, 255, 0.06); }
+.tour-from strong { color: var(--gold); }
+.tour-card .link-arrow { color: #8fe3ec; }
+.tour-body h3 a:hover { color: var(--gold); }
+.story { background: #0f2538; border-color: rgba(255, 255, 255, 0.08); }
+.story blockquote { color: #fff; }
+.story blockquote p:not(.story-lead) { color: rgba(255, 255, 255, 0.66); }
+.story-tags li { background: rgba(207, 174, 107, 0.14); color: var(--gold); }
+.story figcaption { border-top-color: rgba(255, 255, 255, 0.1); }
+.story figcaption a, .story figcaption { color: #8fe3ec; }
+.story-meta { color: rgba(255, 255, 255, 0.5); }
+.values { margin-top: var(--frame); margin-bottom: var(--frame); }
+.cta { background: radial-gradient(70% 120% at 50% 120%, rgba(207, 174, 107, 0.28) 0%, transparent 60%), #0b1d2e; }
+.site-footer { background: #f6f4ef; }
+.tour-packages { background: var(--sand); margin: var(--frame); border-radius: var(--radius-lg); }
+.tour-packages h2 { color: #fff; }
+.tour-packages h2 em { color: var(--gold); }
+.tour-packages .eyebrow { color: #8fe3ec; background: rgba(255, 255, 255, 0.07); }

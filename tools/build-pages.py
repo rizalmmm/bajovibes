@@ -146,7 +146,7 @@ def main():
   <title>{tour['title']}</title>
   <meta name="description" content="{tour['description']}">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0f2536">
+  <meta name="theme-color" content="#0d3b47">
   <link rel="canonical" href="{url}">
 
   <meta property="og:type" content="website">
