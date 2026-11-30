@@ -3,9 +3,16 @@
   var toggle = document.getElementById('nav-toggle');
   var nav = document.getElementById('main-nav');
 
-  // Header shadow on scroll
+  var waFloat = document.querySelector('.wa-float');
+  var hero = document.querySelector('.hero');
+
+  // Header shadow on scroll; WhatsApp button appears once the hero is passed
   function onScroll() {
     header.classList.toggle('is-scrolled', window.scrollY > 10);
+    if (waFloat) {
+      var threshold = hero ? hero.offsetHeight * 0.6 : 0;
+      waFloat.classList.toggle('is-visible', window.scrollY >= threshold);
+    }
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
